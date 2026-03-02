@@ -1,0 +1,440 @@
+body {
+    background-color: rgb(247, 246, 246);
+    margin: 0px;
+}
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* NAVIGASI MENU */
+header {
+    background-color: white;
+    position: sticky;
+    top: 0;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 3px rgb(230, 229, 229);
+    padding: 20px 0px;
+    width: 100%;
+}
+
+header nav {
+    height: 100%;
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contoh {
+    position: sticky;
+    top: 0;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+nav ol {
+    display: flex;
+    gap:40px;
+    list-style:none;
+    font-weight: 600;
+    font-size: 17px;
+}
+.hamburger-menu {
+    display: none;
+}
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+.menu a:hover {
+    color: #0000ff;
+}
+.menu a:active {
+    color: red;
+    transform: scale(0.9);
+    -webkit-transform: scale(0.9);
+    -moz-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    -o-transform: scale(0.9);
+}
+.menu.menu-active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    /* left: 80px; */
+    top: 86px;
+    right: 0px;
+    width: 200px;
+    height: 90vh;
+    padding: 15px;
+    background-color: white;
+}
+.menu.menu-active a {
+    border-bottom: 2px solid black;
+}
+
+/* MOBILE NAVBAR */
+@media screen and (max-width:750px) {
+    nav ol{
+        display: none;
+    }
+    header nav{
+        padding: 0px 10px;
+    }
+    .hamburger-menu {
+        width: 30px;
+        display: block;
+    }
+}
+
+
+
+/* INI CODE UNTUK MAIN */
+main {
+    
+    max-width: 1000px;
+    margin: auto;
+    padding-top: 30px;
+
+}
+
+.subjudul {
+    color: rgb(61, 117, 214);
+    margin-bottom: 20px;
+}
+
+.judul {
+    font-size: 50px;
+    line-height: 49px;
+}
+
+.profile {
+    width: 100%;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.follow {
+    padding: 5px 10px;
+    background-color: white;
+    border-radius: 30px;
+    border-color: rgb(231, 230, 230);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.desk_profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.desk_profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+
+}
+
+
+.gambar_berita {
+    width: 100%;
+    height: 550px;
+    margin-top: 60px;
+    border-radius: 20px;
+    background-image: url(../assets/city.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: -140px;
+}
+
+
+
+/* INI CODE UNTUK MAIN MOBILE */
+@media screen and (max-width:750px) {
+    main {
+        padding: 20px 10px;
+    }
+
+    .judul {
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .subjudul {
+        font-size: 20px;
+        margin-bottom: 7px;
+    }
+}
+
+
+/* isis beritas */
+.container-isi {
+    padding: 40px 0px;
+    max-width: 750px;
+    margin: auto;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgb(68, 68, 68);
+}
+
+
+.isi-pengantar::first-letter {
+    font-size: 65px;
+    margin-right: 5px;
+    color: blue;
+    float: left;
+}
+
+.desk-isi-satu {
+    margin-top: 20px;
+}
+
+.desk-isi-satu h2 {
+    margin-bottom: 20px;
+    color: black;
+}
+
+.blok-quotes {
+    display: flex;
+    align-items: center;
+}
+
+blockquote {
+    margin: 40px 0px;
+    font-size: 28px;
+    border-left: 5px solid #0000ff;
+    padding-left: 30px;
+}
+
+iframe {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+
+/* fitur likes */
+.likes {
+    height: 200px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.fitur-likes {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 100%;
+    border: none;
+    box-shadow: 0 2px 5px #9d9c9c;
+    cursor: pointer;
+    
+}
+.fitur-likes img{
+    width: 40%;
+    
+}
+.likes h3 {
+    margin-top: 15px;
+    font-size:25px;
+    font-weight: 600;
+}
+
+.likes p{
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(151, 151, 151);
+    text-transform: uppercase;
+}
+
+.fitur-likes:hover{
+    box-shadow: 0 2px 5px blue;
+    transform: scale(1.1);
+}
+
+.fitur-likes.button-active {
+    background-color: #9d9c9c;
+}
+
+/* INI CODE UNTUK MAIN MOBILE */
+@media screen and (max-width:750px) {
+.container-isi{
+    margin-top: -90px;
+    font-size: 19px;
+}
+.container-isi h2{
+    font-size: 27px;
+}
+blockquote{
+    font-size: 27px;
+}
+}
+
+/* BERITA LAINNYA */
+.berita-lainnya {
+    width: 100%;
+    background-color: white;
+    /* padding: 70px 10px; */
+
+}
+
+.container-berita-lain,  .container-comments  {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.container-berita-lain h2 {
+    font-size: 30px;
+}
+
+.daftar-berita-lain{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+.berita img {
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+
+.berita {
+    width: 300px;
+}
+
+.berita p {
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: blue;
+}
+
+.berita a {
+    font-size: 25px;
+    font-weight: 600;
+    color:  black;
+    text-decoration: none;
+}
+
+@media screen and (max-width:750px) {
+    .berita {
+        width: 100%;
+    }
+
+    .berita img {
+        width: 100%;
+        border-radius: 20px;
+    }
+}
+
+.comments h2 {
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.wrapper-comments {
+    /* background-color: #9d9c9c; */
+    width: 100%;
+    /* height: 500px; */
+    margin-top: 40px;
+}
+
+
+/* .input-comments, .img-no {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+} */
+
+/* .input-comments textarea {
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px;
+    height: 100px;
+}
+
+.ketik-comments {
+    display: flex;
+    gap: 20px;
+} */
+
+    .input-comments .img-me, .lihat-comments .img-me{
+        width: 50px;
+        height: 50px;
+        border-radius: 100%;
+    }
+    .input-comments textarea{
+        width: 100%;
+        border-radius: 10px;
+        padding: 10px;
+        height: 180px;
+    }
+
+    .input-comments textarea::placeholder{
+        font-size: 18px;
+        
+    }
+
+    .ketik-comments{
+        display: flex;
+        gap: 20px;
+    }
+
+    .post-comments{
+        background-color: blue;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        font-size: 15px;
+        font-weight: 600;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+    .wrapper-post-comments{
+        width: 100%;
+        /* background-color: red; */
+        margin-top: 20px;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .lihat-comments{
+        display: flex;
+        gap: 20px;
+    }
+    .komentar .name{
+        display: flex;
+        width: 100%;
+        align-items: center;
+        gap: 10px;
+    }
+    .lihat-comments p{
+        margin-top: 10px;
+        font-size: 18px;
+        color: rgb(70, 70, 70);
+    }
